@@ -10,7 +10,7 @@ Simulatore cinematico del robot Panda per il corso di Programmazione dei Robot.
 - Installare i questo pacchetto e le dipendenze
 Nella cartella src del ros workspace
 ```bash
-git clone https://github.com/Vanvitelli-Robotics/uclv_aipr_panda_sim.git 
+git clone https://github.com/Vanvitelli-Robotics-AIPR/uclv_aipr_panda_sim.git 
 sudo apt update && rosdep install -r --from-paths . --ignore-src --rosdistro $ROS_DISTRO -y
 ```
 
@@ -28,7 +28,7 @@ rqt_graph
 
 ## Esempio con CLIK e generatori di traiettoria
 
-Un esempio di utilizzo con algoritmo CLIK e generatori di traiettoria è disponibile al seguente [link](https://github.com/Vanvitelli-Robotics/uclv_aipr_panda_clik_demo.git).
+Un esempio di utilizzo con algoritmo CLIK e generatori di traiettoria è disponibile al seguente [link](https://github.com/Vanvitelli-Robotics-AIPR/uclv_aipr_panda_clik_demo.git).
 
 ## License
 
